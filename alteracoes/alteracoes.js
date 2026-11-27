@@ -70,7 +70,8 @@ document.querySelectorAll('#parceiros .logo-carousel').forEach(carousel => {
   const track = carousel.querySelector('.logo-track');
   const duplicate = track.firstElementChild.cloneNode(true);
   duplicate.setAttribute('aria-hidden', 'true');
-  duplicate.inert = true;
+  // A cópia visual mantém os links clicáveis sem duplicar a ordem do teclado.
+  duplicate.querySelectorAll('a, button, [tabindex]').forEach(element => { element.tabIndex = -1; });
   track.append(duplicate);
 
   const motion = matchMedia('(prefers-reduced-motion: reduce)');

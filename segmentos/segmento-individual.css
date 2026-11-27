@@ -1,0 +1,45 @@
+/* Extensões do modelo visual existente para páginas de segmentos. */
+.segment-detail-page .segment-hero { padding-top: 64px; }
+.segment-hero-photo > img { object-position: 50% 40%; }
+.segment-hero-proof > span { display: block; max-width: 230px; line-height: 1.5; }
+.segment-platforms { padding-block: 22px 52px; border-bottom: 1px solid #e5d5ef; }
+.segment-detail-page .segment-platforms h2 { margin: 0 0 30px; color: #66596e; font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-align: center; }
+.segment-platforms ul { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: center; gap: 36px; margin: 0; padding: 0; list-style: none; }
+.segment-platforms li { display: grid; place-items: center; min-width: 0; }
+.segment-platforms img { display: block; width: 100%; max-width: 148px; height: 40px; object-fit: contain; }
+.segment-platforms .is-monochrome { filter: brightness(0); }
+.segment-scope .service-detail-scope-card:nth-child(2) .service-detail-icon { color: #a3630b; background: #fff5e6; border-color: #f4dfbd; }
+.segment-scope .service-detail-scope-card:nth-child(4) .service-detail-icon { color: #147d52; background: #eaf6ef; border-color: #cee5d7; }
+.segment-paths { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 40px; }
+.segment-paths article { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: 12px 30px 0 0; border-right: 1px solid #d9b0f140; }
+.segment-paths article:last-child { padding-right: 0; border-right: 0; }
+.segment-path-icon { display: block; width: 28px; height: 28px; margin-bottom: 24px; color: #d9b0f1; }
+.segment-path-icon svg { width: 100%; height: 100%; }
+.segment-detail-page .segment-paths h3 { margin: 0 0 16px; color: #fff; font-size: 22px; font-weight: 600; line-height: 1.35; letter-spacing: -.5px; }
+.segment-paths p { margin: 0 0 28px; color: #e5d7ee; font-size: 16px; line-height: 1.8; }
+.segment-text-link { display: inline-flex; align-items: center; gap: 10px; margin-top: auto; color: #8312bf; font-size: 15px; font-weight: 500; line-height: 1.6; text-decoration: none; }
+.segment-text-link svg { width: 18px; height: 18px; flex: none; transition: transform .18s ease; }
+.segment-text-link:hover svg { transform: translateX(3px); }
+.segment-text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.segment-journeys-band .segment-text-link { color: #e3b2fa; }
+.segment-detail-page #duvidas .segment-text-link { margin-bottom: 24px; }
+.segment-detail-page .service-detail-hub-capture figcaption { font-size: 14px; }
+@media (max-width: 1000px) {
+  .segment-hero-photo > img { height: auto; aspect-ratio: 3 / 2; }
+  .segment-paths { gap: 24px; }
+  .segment-paths article { padding-right: 22px; }
+}
+@media (max-width: 760px) {
+  .segment-detail-page .segment-hero { padding-top: 32px; }
+  .segment-platforms { padding-block: 20px 40px; }
+  .segment-platforms ul { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px 24px; }
+  .segment-platforms img { max-width: 125px; height: 32px; }
+  .segment-paths { grid-template-columns: minmax(0,1fr); gap: 30px; }
+  .segment-paths article { padding: 0 0 30px; border-right: 0; border-bottom: 1px solid #d9b0f140; }
+  .segment-paths article:last-child { padding-bottom: 0; border-bottom: 0; }
+  .segment-path-icon { margin-bottom: 18px; }
+  .segment-paths p { margin-bottom: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .segment-text-link svg { transition: none; }
+}

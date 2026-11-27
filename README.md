@@ -1,16 +1,27 @@
-# Unclik — Versões da home
+# Unclik — Páginas e versões
 
-Publicação do site atual da Unclik (página inicial, Planos e Quem somos), com as versões anteriores 3 e 6 preservadas.
+Publicação estática das páginas para aprovação.
 
 | Página | Visualizar |
 | --- | --- |
-| Seleção das versões | https://leticiafmoura.github.io/unclik-versoes/ |
-| Versão 3 | https://leticiafmoura.github.io/unclik-versoes/versao-3/ |
-| Versão 6 | https://leticiafmoura.github.io/unclik-versoes/versao-6/ |
-| Alterações | https://leticiafmoura.github.io/unclik-versoes/alteracoes/ |
+| Página inicial | https://leticiafmoura.github.io/unclik-versoes/alteracoes/ |
 | Planos | https://leticiafmoura.github.io/unclik-versoes/planos/ |
 | Quem somos | https://leticiafmoura.github.io/unclik-versoes/quem-somos/ |
+| Trabalhe conosco | https://leticiafmoura.github.io/unclik-versoes/trabalhe-conosco/ |
+| Abertura de empresa | https://leticiafmoura.github.io/unclik-versoes/abertura-de-empresa/ |
+| Transferência de contabilidade | https://leticiafmoura.github.io/unclik-versoes/transferencia-de-contabilidade/ |
+| Migração de MEI para ME | https://leticiafmoura.github.io/unclik-versoes/migracao-de-mei-para-me/ |
+| Sede virtual | https://leticiafmoura.github.io/unclik-versoes/sede-virtual/ |
+| Infoprodutores | https://leticiafmoura.github.io/unclik-versoes/infoprodutores/ |
+| eNotas | https://leticiafmoura.github.io/unclik-versoes/enotas/ |
+| Contato | https://leticiafmoura.github.io/unclik-versoes/contato/ |
+| HUB Unclik | https://leticiafmoura.github.io/unclik-versoes/hub/ |
+| Blog | https://leticiafmoura.github.io/unclik-versoes/blog/ |
+| Modelo de artigo | https://leticiafmoura.github.io/unclik-versoes/blog/como-emitir-nota/ |
+| Autora Miriane Barreto | https://leticiafmoura.github.io/unclik-versoes/blog/autor/miriane-barreto/ |
+| Versão 3 | https://leticiafmoura.github.io/unclik-versoes/versao-3/ |
+| Versão 6 | https://leticiafmoura.github.io/unclik-versoes/versao-6/ |
 
-Site estático em HTML, CSS e JavaScript. As páginas Planos e Quem somos compartilham arquivos de `alteracoes/`; essas três pastas devem ser publicadas juntas. A publicação pelo GitHub Pages usa a branch `main`, pasta raiz; `.nojekyll` mantém a entrega direta dos arquivos. Atualizações nesta branch são publicadas automaticamente.
+A seleção de páginas está em https://leticiafmoura.github.io/unclik-versoes/. O GitHub Pages publica automaticamente a branch main, pasta raiz, com .nojekyll. As dependências compartilhadas devem ser publicadas junto com as páginas.
 
-Links e formulários preservam o comportamento demonstrativo das versões de origem.
+Todos os cards de artigos levam ao mesmo template enquanto as demais páginas individuais não forem desenvolvidas. Formulários preservam o comportamento demonstrativo; o envio a CRM ou e-mail depende de integração futura. O catálogo Todos os serviços não faz parte desta publicação.

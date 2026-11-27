@@ -12,12 +12,15 @@
     img { width: 150px; height: auto; margin-bottom: 32px; }
     h1 { margin: 0 0 12px; font-size: clamp(28px, 5vw, 44px); line-height: 1.2; }
     p { margin: 0 0 32px; color: #65576f; }
-    nav { display: grid; gap: 14px; }
-    a { padding: 24px; display: flex; justify-content: space-between; gap: 20px; border: 1px solid #decce9; border-radius: 20px; background: #fff; color: #5b1484; font-size: 20px; font-weight: 600; text-decoration: none; }
+    nav { display: grid; gap: 32px; }
+    nav section { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+    nav h2 { grid-column: 1 / -1; margin: 0 0 2px; color: #281039; font-size: 18px; }
+    a { min-width: 0; padding: 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px; border: 1px solid #decce9; border-radius: 20px; background: #fff; color: #5b1484; font-size: 17px; font-weight: 600; text-decoration: none; }
     a:hover { border-color: #8312bf; }
     a:focus-visible { outline: 3px solid #147d52; outline-offset: 4px; }
     a::after { content: ""; flex-shrink: 0; align-self: center; width: 8px; height: 8px; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; transform: rotate(45deg); }
-    a.current-version { background: #147d52; border-color: #147d52; color: #fff; }
+    a.current-version { grid-column: 1 / -1; background: #147d52; border-color: #147d52; color: #fff; }
+    @media(max-width:600px) { nav section { grid-template-columns: minmax(0,1fr); } }
   </style>
   <link rel="stylesheet" href="versao-6/shared-assets/fonts/fonts.css">
 </head>
@@ -25,13 +28,38 @@
   <main>
     <img src="versao-6/shared-assets/unclik-logo-roxo-oficial.png" alt="Unclik">
     <h1>Páginas e versões da Unclik</h1>
-    <p>Acesse o site atual ou consulte as versões anteriores.</p>
-    <nav aria-label="Versões disponíveis">
-      <a class="current-version" href="alteracoes/">Página inicial</a>
-      <a href="planos/">Planos</a>
-      <a href="quem-somos/">Quem somos</a>
-      <a href="versao-3/">Versão 3</a>
-      <a href="versao-6/">Versão 6</a>
+    <p>Acesse as páginas atuais ou consulte as versões anteriores.</p>
+    <nav aria-label="Páginas e versões disponíveis">
+      <section aria-labelledby="current-pages-title">
+        <h2 id="current-pages-title">Site atual</h2>
+        <a class="current-version" href="alteracoes/">Página inicial</a>
+        <a href="planos/">Planos</a>
+        <a href="quem-somos/">Quem somos</a>
+        <a href="trabalhe-conosco/">Trabalhe conosco</a>
+        <a href="contato/">Contato</a>
+        <a href="hub/">HUB Unclik</a>
+        <a href="blog/">Blog e conteúdos</a>
+      </section>
+      <section aria-labelledby="services-title">
+        <h2 id="services-title">Serviços</h2>
+        <a href="abertura-de-empresa/">Abertura de empresa</a>
+        <a href="transferencia-de-contabilidade/">Transferência de contabilidade</a>
+        <a href="migracao-de-mei-para-me/">Migração de MEI para ME</a>
+        <a href="sede-virtual/">Sede virtual</a>
+      </section>
+      <section aria-labelledby="segments-title">
+        <h2 id="segments-title">Segmento</h2>
+        <a href="infoprodutores/">Infoprodutor</a>
+      </section>
+      <section aria-labelledby="partners-title">
+        <h2 id="partners-title">Parceiro</h2>
+        <a href="enotas/">eNotas</a>
+      </section>
+      <section aria-labelledby="previous-versions-title">
+        <h2 id="previous-versions-title">Versões anteriores</h2>
+        <a href="versao-3/">Versão 3</a>
+        <a href="versao-6/">Versão 6</a>
+      </section>
     </nav>
   </main>
 </body>

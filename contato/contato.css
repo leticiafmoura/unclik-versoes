@@ -1,0 +1,83 @@
+.contact-page { background: #fff; color: var(--brand-ink); }
+.contact-page main [id] { scroll-margin-top: 104px; }
+.contact-page img[src="../alteracoes/assets/logo-unclik-roxo.png"] { filter: url(#unclik-brand-purple); }
+:root .contact-page .contact-hero :is(h1,h2,h3) { margin: 0; max-width: none; font-family: Poppins, sans-serif; font-weight: 600; color: var(--brand-ink); }
+:root .contact-page main h1 { font-size: clamp(2.5rem, 4.2vw, 4rem); line-height: 1.12; letter-spacing: -.045em; }
+:root .contact-page main :is(h1,h2) em { font: inherit; color: var(--brand-purple); white-space: normal; }
+.contact-page main p { font-size: 1rem; line-height: 1.75; }
+.contact-page main .contact-eyebrow { margin: 0 0 20px; color: var(--brand-purple); font-size: .875rem; line-height: 1.5; letter-spacing: .08em; font-weight: 600; text-transform: uppercase; }
+.contact-page .contact-hero a:focus-visible { outline: 3px solid #a64fd4; outline-offset: 5px; }
+.contact-page main svg { flex-shrink: 0; }
+
+.contact-hero { background: #faf7fd; padding-block: 72px 132px; }
+.contact-hero-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 80px; align-items: start; }
+.contact-hero-copy { min-width: 0; padding-top: 12px; }
+.contact-page main .contact-intro { margin: 26px 0 30px; max-width: 48ch; color: #62566b; }
+.contact-channels { display: grid; gap: 14px; margin-block: 34px 30px; }
+.contact-channels a { display: flex; align-items: center; gap: 16px; padding: 22px 24px; border-radius: 24px; min-width: 0; transition: background .2s, color .2s, border-color .2s; }
+.contact-channels a > span:nth-child(2) { flex: 1; min-width: 0; }
+.contact-channels .contact-channel-label { display: block; margin-bottom: 4px; font-size: .875rem; line-height: 1.5; }
+.contact-channels strong { display: block; font-size: 1.125rem; line-height: 1.5; font-weight: 500; overflow-wrap: anywhere; }
+.contact-channel-icon { display: grid; place-items: center; flex: 0 0 42px; }
+.contact-channel-icon svg { width: 30px; height: 30px; }
+.contact-whatsapp { background: var(--brand-ink); color: #fff; border: 1px solid var(--brand-ink); }
+.contact-whatsapp:hover { background: #4b1268; border-color: #4b1268; color: #fff; }
+.contact-email { background: #fff; border: 1px solid #e4d2ed; color: var(--brand-ink); }
+.contact-email .contact-channel-label { color: #62566b; }
+.contact-email .contact-channel-icon, .contact-email > svg { color: var(--brand-purple); }
+.contact-email:hover { color: var(--brand-purple); background: #f4eafa; border-color: #c99ae0; }
+.contact-hours { display: flex; gap: 14px; align-items: flex-start; padding: 8px 0; }
+.contact-hours > svg { color: var(--brand-purple); margin-top: 2px; }
+.contact-hours strong { font-size: .875rem; font-weight: 500; }
+.contact-page main .contact-hours p { margin: 5px 0 4px; font-size: .875rem; color: #62566b; }
+.contact-hours span { color: #62566b; font-size: .875rem; line-height: 1.65; }
+
+.contact-page .v3-lead-form { border: 1px solid #eadcf2; padding: 36px; box-shadow: 0 14px 48px #30014906; }
+:root .contact-page main .v3-lead-form h2 { font-size: 1.625rem; line-height: 1.35; letter-spacing: -.025em; }
+.contact-page main .v3-lead-form > p { margin: 12px 0 26px; font-size: .875rem; line-height: 1.7; color: #62566b; }
+.contact-page .v3-form-grid { gap: 20px 16px; align-items: end; }
+.contact-page #lead-form .v3-form-grid { grid-template-columns: minmax(0,1fr); }
+.contact-page .v3-form-grid label { font-size: .875rem; }
+.contact-page .v3-form-grid label small { font-size: .875rem; }
+.contact-page .v3-form-grid :is(input,select) { min-height: 50px; font-size: .9375rem; background-color: #fff; }
+.contact-page .v3-form-grid textarea { display: block; box-sizing: border-box; width: 100%; min-width: 0; min-height: 144px; padding: 11px 13px; border: 1px solid #ddcee5; border-radius: 12px; background: #fff; color: #3f2c4b; font: 400 .9375rem/1.6 Poppins, sans-serif; resize: vertical; }
+.contact-page .v3-form-grid textarea::placeholder { color: #897591; opacity: 1; }
+.contact-page .v3-form-grid textarea:focus-visible { outline: 2px solid #a25ac9; outline-offset: 2px; }
+.contact-page .v3-form-grid select { appearance: none; background-image: url("../alteracoes/assets/tabler/chevron-down.svg"); background-repeat: no-repeat; background-position: right 12px center; background-size: 18px; padding-right: 36px; }
+.contact-page main .v3-lead-form > .v3-form-privacy { margin-block: 26px 20px; font-size: .875rem; line-height: 1.7; }
+.contact-page .v3-lead-form .button { min-height: 54px; padding: 14px 20px; font-size: .875rem; font-weight: 500; border-radius: 999px; }
+
+@media(max-width:1200px) {
+  .contact-hero-grid { gap: 40px; }
+  .contact-page .v3-lead-form { padding: 30px; }
+  .contact-channels a { padding-inline: 20px; gap: 12px; }
+}
+@media(max-width:1000px) {
+  .contact-hero-grid { grid-template-columns: minmax(0,1fr); gap: 48px; }
+  .contact-hero-copy { padding-top: 0; }
+  .contact-page main h1 { max-width: 16ch; }
+  .contact-page main .contact-intro { max-width: 58ch; }
+  .contact-channels { max-width: 620px; }
+}
+@media(max-width:760px) {
+  .contact-hero { padding-block: 46px 94px; }
+  .contact-hero-grid { gap: 36px; }
+  .contact-page main h1 { font-size: 2.5rem; }
+  .contact-page main .contact-eyebrow { margin-bottom: 16px; }
+  .contact-page main .contact-intro { margin-top: 22px; }
+  .contact-channels { margin-block: 28px 22px; }
+  .contact-channels a { padding: 20px 16px; border-radius: 22px; gap: 10px; }
+  .contact-channel-icon { flex-basis: 32px; }
+  .contact-channel-icon svg { width: 27px; height: 27px; }
+  .contact-channels strong { font-size: 1rem; }
+  .contact-channels .contact-channel-label { font-size: .875rem; }
+  .contact-channels a > svg { width: 20px; height: 20px; }
+  .contact-page .v3-lead-form { padding: 26px 22px; border-radius: 26px; }
+  .contact-page .v3-form-grid { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  .contact-page .v3-form-grid :is(input,select,textarea) { font-size: 1rem; }
+}
+@media(max-width:380px) {
+  .contact-page main h1 { font-size: 2.25rem; }
+  .contact-channels a { gap: 8px; padding-inline: 12px; }
+  .contact-channel-icon { flex-basis: 28px; }
+}

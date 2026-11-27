@@ -32,7 +32,13 @@
 :root body.home-alteracoes #contato .v3-contact-copy p{color:#e5d7ee}
 :root body.home-alteracoes #contato .v3-lead-form{background:#fff;box-shadow:0 16px 52px #17062024;border-color:#fff}
 :root body.home-alteracoes .site-footer{position:relative;z-index:1;background:#fff;border-radius:48px 48px 0 0;margin-top:-32px}
-/* A abertura mantém o retrato dentro dos limites da própria seção. */
+/* Cards de artigos com chamada de leitura e foco por teclado. */
+:root body.home-alteracoes #conteudos .article-card{display:flex;flex-direction:column;height:100%}
+:root body.home-alteracoes #conteudos .article-card .article-cover{flex-shrink:0}
+:root body.home-alteracoes #conteudos .home-article-cta{display:inline-flex;align-items:center;align-self:flex-start;gap:8px;margin-top:auto;padding-top:24px;color:var(--brand-purple);font-size:14px;font-weight:500;line-height:1.5}
+:root body.home-alteracoes #conteudos .home-article-cta svg{width:18px;height:18px;stroke-width:1.5}
+:root body.home-alteracoes #conteudos .article-card:hover .home-article-cta{text-decoration:underline;text-underline-offset:4px}
+:root body.home-alteracoes #conteudos .article-card:focus-visible{outline:3px solid var(--brand-purple);outline-offset:6px;border-radius:18px}
 @media(min-width:901px){
   :root body.home-alteracoes .section-band[data-section="numeros"] #numeros{padding-top:76px;padding-bottom:88px}
 }

@@ -19,6 +19,12 @@
   display: contents;
 }
 
+.home-alteracoes .site-header .mega-menu-links > a.mega-menu-overview {
+  grid-column: 1 / -1;
+  min-height: 72px;
+  background: #f5edf9;
+}
+
 /* Todos os painéis compartilham o alinhamento e a largura do header. */
 .home-alteracoes .site-header .nav-wrap {
   position: relative;
@@ -255,3 +261,6 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Destinos ainda não disponíveis na prévia mantêm o conteúdo sem interação. */
+.home-alteracoes a[aria-disabled="true"] { pointer-events: none; cursor: default; }

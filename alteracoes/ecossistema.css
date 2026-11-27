@@ -58,7 +58,7 @@
    padding-inline-end:var(--logo-gap);
  }
  :root body.home-alteracoes #parceiros .logo-carousel.is-animated .logo-card{width:var(--logo-card-width)}
- :root body.home-alteracoes #parceiros .logo-carousel:focus-visible .logo-track{animation-play-state:paused}
+ :root body.home-alteracoes #parceiros .logo-carousel:focus-within .logo-track{animation-play-state:paused}
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
  :root body.home-alteracoes #parceiros .logo-carousel.is-animated:hover .logo-track{animation-play-state:paused}

@@ -1,0 +1,34 @@
+/* Visual compartilhado com a página inicial em v3.css, secoes.css e grid.css. */
+/* Mantém a decoração recortada sem rolar a seção ao focar um campo inválido. */
+:root body.plans-page #contato.v3-contact { overflow: clip; }
+.plans-contact-form .v3-form-grid select {
+  appearance: none;
+  padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238312bf' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-size: 18px 18px;
+  background-repeat: no-repeat;
+}
+:root body.plans-page .plans-contact-form .button {
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  white-space: normal;
+  text-align: center;
+  cursor: pointer;
+}
+:root body.plans-page .plans-contact-form .plans-contact-submit:disabled { opacity: .65; cursor: wait; }
+.v3-lead-form > .plans-contact-status { margin: 16px 0 0; color: #147d52; }
+.plans-contact-status:empty { display: none; }
+.v3-lead-form > .plans-contact-status[data-error="true"] { color: #a52c3b; }
+:root body.plans-page .plans-contact-form .plans-contact-whatsapp { margin-top: 16px; }
+:root body.plans-page .plans-contact-form [hidden] { display: none; }
+.plans-contact-noscript a { color: #8312bf; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) {
+  :root body.plans-page #contato .v3-contact-person { flex-direction: column; align-items: flex-start; gap: 14px; }
+}
