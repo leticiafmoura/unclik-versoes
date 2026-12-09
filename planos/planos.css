@@ -56,14 +56,15 @@
 }
 
 :root body.plans-page .plans-hero-actions .button-outline {
-  border: 2px solid #e3b2fa;
-  background: transparent;
-  color: #fff;
+  border: 2px solid var(--secondary-bg);
+  background: var(--secondary-bg);
+  color: var(--secondary-ink);
 }
 
 :root body.plans-page .plans-hero-actions .button-outline:hover {
-  background: #fff;
-  color: #300149;
+  background: var(--secondary-hover);
+  border-color: var(--secondary-hover);
+  color: var(--secondary-ink);
 }
 
 :root body.plans-page .plans-hero-actions .button-outline:focus-visible {
@@ -124,7 +125,6 @@
 .plan-feature-list > li { display: flex; align-items: flex-start; gap: 10px; }
 .plan-feature-icon { display: block; flex: 0 0 auto; width: 18px; height: 18px; margin-top: 3px; color: #8312bf; }
 .plan-highlights { margin-top: auto; padding-top: 28px; font-size: 14px; }
-.v3-plan-vip .plan-highlights { padding-bottom: calc(12px + 3.1em); }
 .plans-page .plan-highlight-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

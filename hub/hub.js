@@ -10,7 +10,7 @@
   const tabList = tabLists[0];
   const tabs = Array.from(tabList.querySelectorAll('button[role="tab"]'));
   const panels = Array.from(demo.querySelectorAll('div[role="tabpanel"]'));
-  if (tabs.length !== 3 || panels.length !== 3) return;
+  if (!tabs.length || panels.length !== tabs.length) return;
 
   const ids = [...tabs, ...panels].map(element => element.id);
   if (ids.some(id => !id || /\s/.test(id)) || new Set(ids).size !== ids.length) return;

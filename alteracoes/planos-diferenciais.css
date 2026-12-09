@@ -3,8 +3,8 @@
 :root body.home-alteracoes #planos .v3-plan-vip{background:#eee3f6;border-color:#e1ceeb}
 :root body.home-alteracoes #planos .v3-plan-vip h3{display:flex;align-items:center;gap:12px}
 :root body.home-alteracoes #planos .v3-plan-vip-diamond{display:block;flex:none;width:28px;height:28px;color:#8312bf}
-:root body.home-alteracoes #planos .v3-plan-vip .button{background:#fff;color:#8312bf}
-:root body.home-alteracoes #planos .v3-plan-vip .button:hover{background:#f8f3fb;color:#8312bf}
+:root body.home-alteracoes #planos .v3-plan-vip .button{background:var(--secondary-bg);border-color:var(--secondary-bg);color:var(--secondary-ink)}
+:root body.home-alteracoes #planos .v3-plan-vip .button:hover{background:var(--secondary-hover);border-color:var(--secondary-hover);color:var(--secondary-ink)}
 :root body.home-alteracoes #planos .plan-differentials{padding:26px 30px 30px;margin:28px 0 0;border-radius:24px;background:#300149;color:#fff}
 :root body.home-alteracoes #planos .plan-differentials ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--layout-gap);padding:0;margin:0;list-style:none}
 :root body.home-alteracoes #planos .plan-differentials li{display:flex;align-items:flex-start;gap:14px;min-width:0;margin:0;padding:0 20px 0 0;border-right:1px solid #d294ef40}

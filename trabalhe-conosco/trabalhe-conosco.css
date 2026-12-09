@@ -68,6 +68,11 @@
 .careers-job-location svg { flex-shrink: 0; }
 .careers-page main .careers-job .button { width: 100%; padding-inline: 16px; }
 
+.careers-linkedin { padding-bottom: var(--careers-space); text-align: center; }
+.careers-linkedin-copy { min-width: 0; max-width: 760px; margin-inline: auto; }
+.careers-page main .careers-linkedin-copy > p:not(.careers-eyebrow) { max-width: 62ch; margin: 24px auto 0; color: #62566b; }
+.careers-linkedin-copy > .button { max-width: 100%; margin-top: 28px; }
+
 .careers-cta { width: calc(100% - 48px); margin: 8px auto 24px; padding: 64px 48px; border-radius: 32px; background: #f1e4f8; }
 .careers-cta-inner { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 56px; max-width: var(--layout-width); margin: auto; }
 .careers-page main .careers-cta p { max-width: 50ch; margin: 20px 0 0; color: #62566b; }
@@ -116,6 +121,7 @@
   .careers-page main .careers-profile-grid p { margin-top: 10px; }
   .careers-job { padding: 24px; border-radius: 24px; }
   :root .careers-page main .careers-job h3 { font-size: 1.5rem; }
+  .careers-linkedin-copy > .button { width: 100%; }
   .careers-cta { width: calc(100% - 32px); margin-block: 0 16px; padding: 40px 24px; border-radius: 28px; }
   .careers-cta .button { justify-self: stretch; white-space: normal; }
 }

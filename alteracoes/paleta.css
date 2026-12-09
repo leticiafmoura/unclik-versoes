@@ -1,4 +1,7 @@
 /* Roxo oficial também nos logotipos em PNG, sem editar as imagens originais. */
-:root body.home-alteracoes{--brand-purple:#8312bf;--brand-ink:#300149;--brand-lilac:#d294ef}
+:root body.home-alteracoes{--brand-purple:#8312bf;--brand-ink:#300149;--brand-lilac:#d294ef;--secondary-bg:#d294ef;--secondary-hover:#c47ce6;--secondary-ink:#300149}
+:root body.home-alteracoes main :is(.button-outline,.button-outline-light,.button-secondary){background:var(--secondary-bg);border-color:var(--secondary-bg);color:var(--secondary-ink)}
+:root body.home-alteracoes main :is(.button-outline,.button-outline-light,.button-secondary):hover{background:var(--secondary-hover);border-color:var(--secondary-hover);color:var(--secondary-ink)}
+:root body.home-alteracoes main :is(.button-outline,.button-outline-light,.button-secondary):focus-visible{outline:3px solid var(--brand-purple);outline-offset:4px}
 :root body.home-alteracoes .brand-color-definitions{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
 :root body.home-alteracoes img[src="assets/logo-unclik-roxo.png"]{filter:url(#unclik-brand-purple)}

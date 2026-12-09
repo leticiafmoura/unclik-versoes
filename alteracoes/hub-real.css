@@ -33,12 +33,14 @@
   text-align: center;
 }
 :root body.home-revision.home-v3 .alteracoes-v6 #hub .hub-actions .button-secondary {
-  border-color: #8312bf;
-  background: #fff;
-  color: #8312bf;
+  border-color: var(--secondary-bg);
+  background: var(--secondary-bg);
+  color: var(--secondary-ink);
 }
 :root body.home-revision.home-v3 .alteracoes-v6 #hub .hub-actions .button-secondary:hover {
-  background: #f8f3fb;
+  background: var(--secondary-hover);
+  border-color: var(--secondary-hover);
+  color: var(--secondary-ink);
 }
 :root body.home-revision.home-v3 .alteracoes-v6 #hub .hub-actions .button-secondary:focus-visible {
   outline: 3px solid #8312bf;

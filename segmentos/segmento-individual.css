@@ -3,42 +3,110 @@
 .segment-hero-photo > img { object-position: 50% 40%; }
 .segment-hero-proof > span { display: block; max-width: 230px; line-height: 1.5; }
 .segment-platforms { padding-block: 22px 52px; border-bottom: 1px solid #e5d5ef; }
-.segment-detail-page .segment-platforms h2 { margin: 0 0 30px; color: #66596e; font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-align: center; }
-.segment-platforms ul { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: center; gap: 36px; margin: 0; padding: 0; list-style: none; }
-.segment-platforms li { display: grid; place-items: center; min-width: 0; }
-.segment-platforms img { display: block; width: 100%; max-width: 148px; height: 40px; object-fit: contain; }
-.segment-platforms .is-monochrome { filter: brightness(0); }
+.segment-detail-page .segment-platforms h2 { margin: 0 0 12px; color: #300149; font-size: 24px; font-weight: 600; line-height: 1.4; letter-spacing: -.5px; text-align: center; }
+.segment-platforms > p { max-width: 620px; margin: 0 auto 28px; color: #62566b; font-size: 14px; line-height: 1.8; text-align: center; }
+.segment-platforms .logo-carousel { --logo-gap: 16px; --logo-card-width: 180px; overflow: hidden; }
+.segment-platforms .logo-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,128px),1fr)); gap: var(--logo-gap); margin: 0; padding: 0; list-style: none; }
+.segment-platforms .logo-list[aria-hidden="true"] { display: none; }
+.segment-platforms .logo-card { display: grid; place-items: center; min-height: 100px; min-width: 0; padding: 16px; border: 1px solid #e7dced; border-radius: 16px; background: #fff; }
+.segment-platforms .logo-card-dark { background: #252031; border-color: #252031; }
+.segment-platforms .logo-card img { display: block; width: 100%; max-width: 132px; height: 48px; object-fit: contain; }
+.segment-platforms .logo-card img[src$="/monetizze.svg"] { filter: brightness(0); opacity: .65; }
+.segment-platforms .logo-carousel:focus-visible { outline: 2px solid #8312bf; outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .segment-platforms .logo-carousel.is-animated .logo-track { display: flex; width: max-content; animation: segment-platform-scroll 58s linear infinite; }
+  .segment-platforms .logo-carousel.is-animated .logo-list { display: flex; flex: none; padding-inline-end: var(--logo-gap); }
+  .segment-platforms .logo-carousel.is-animated .logo-card { width: var(--logo-card-width); }
+  .segment-platforms .logo-carousel:focus-within .logo-track { animation-play-state: paused; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .segment-platforms .logo-carousel:hover .logo-track { animation-play-state: paused; }
+}
+@keyframes segment-platform-scroll { to { transform: translateX(-50%); } }
 .segment-scope .service-detail-scope-card:nth-child(2) .service-detail-icon { color: #a3630b; background: #fff5e6; border-color: #f4dfbd; }
 .segment-scope .service-detail-scope-card:nth-child(4) .service-detail-icon { color: #147d52; background: #eaf6ef; border-color: #cee5d7; }
-.segment-paths { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 40px; }
-.segment-paths article { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: 12px 30px 0 0; border-right: 1px solid #d9b0f140; }
-.segment-paths article:last-child { padding-right: 0; border-right: 0; }
-.segment-path-icon { display: block; width: 28px; height: 28px; margin-bottom: 24px; color: #d9b0f1; }
-.segment-path-icon svg { width: 100%; height: 100%; }
-.segment-detail-page .segment-paths h3 { margin: 0 0 16px; color: #fff; font-size: 22px; font-weight: 600; line-height: 1.35; letter-spacing: -.5px; }
-.segment-paths p { margin: 0 0 28px; color: #e5d7ee; font-size: 16px; line-height: 1.8; }
+.segment-video-band { background: #f0e4f8; }
+.segment-video { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 48px; }
+.segment-video-copy { min-width: 0; }
+.segment-video-copy > p:not(.service-detail-eyebrow) { margin: 24px 0 28px; color: var(--detail-muted); font-size: 16px; line-height: 1.8; }
+.segment-video-copy .button { max-width: 100%; min-width: 0; white-space: normal; text-align: center; }
+.segment-challenges-heading { max-width: none; margin: 0 0 40px; text-align: left; }
+.segment-challenges-heading > p:last-child { margin: 24px 0 0; color: var(--detail-muted); font-size: 16px; line-height: 1.8; }
+.segment-challenges-layout { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: center; gap: 48px; }
+.segment-challenges-copy { min-width: 0; }
+.segment-challenges-accordion { display: grid; gap: 24px; }
+.segment-challenge-item { position: relative; padding: 0; border: 0; border-bottom: 1px solid #e5d5ef; border-radius: 0; background: transparent; }
+.segment-challenge-item::after { content: ''; position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; background: var(--detail-purple); transform: scaleX(var(--challenge-progress,0)); transform-origin: left; pointer-events: none; }
+.segment-challenge-item summary { margin: 0 0 20px; padding: 0; cursor: pointer; list-style: none; }
+.segment-challenge-item summary::-webkit-details-marker { display: none; }
+.segment-detail-page .segment-challenge-item h3 { margin: 0; color: var(--detail-ink); font-size: 21px; font-weight: 600; line-height: 1.4; letter-spacing: -.4px; }
+.segment-detail-page .segment-challenge-item[open] h3, .segment-detail-page .segment-challenge-item summary:hover h3 { color: var(--detail-purple); }
+.segment-challenge-body { margin: 0 0 24px; padding: 0; }
+.segment-challenge-body p { margin: 0; color: var(--detail-muted); font-size: 16px; line-height: 1.8; }
+.segment-challenge-body p + p { margin-top: 16px; }
+.segment-challenge-item summary:focus-visible { outline: 2px solid #8312bf; outline-offset: 4px; }
+.segment-challenges-visual { position: relative; min-width: 0; overflow: hidden; border: 1px solid #e5d5ef; border-radius: 32px; background: #f0e4f8; }
+.segment-challenge-image { position: relative; aspect-ratio: 4 / 5; margin: 0; }
+.segment-challenge-image[hidden] { display: none; }
+.segment-challenge-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.segment-challenge-image figcaption { position: absolute; inset: auto 0 0; padding: 64px 28px 28px; background: linear-gradient(transparent,#170724bf); color: #fff; font-size: 22px; font-weight: 500; line-height: 1.4; }
+.segment-challenges-copy .service-detail-section-action { justify-content: flex-start; margin-top: 28px; }
+.segment-challenges .service-detail-section-action .button { max-width: 100%; min-width: 0; white-space: normal; text-align: center; }
+.segment-journeys-heading { max-width: 720px; margin: 0 auto 36px; text-align: center; }
+.segment-journeys-heading > p:last-child { max-width: 620px; margin: 24px auto 0; color: #e5d7ee; font-size: 16px; line-height: 1.8; }
+.segment-journey-tabs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; max-width: 960px; margin: 0 auto 24px; padding: 8px; border: 1px solid #d9b0f14d; border-radius: 999px; background: #ffffff0d; }
+.segment-journey-tab { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 14px 18px; border: 0; border-radius: 999px; background: transparent; color: #fff; font: inherit; font-size: 16px; font-weight: 500; line-height: 1.4; cursor: pointer; }
+.segment-journey-tab svg { flex: none; width: 22px; height: 22px; }
+.segment-journey-tab:hover { background: #ffffff14; }
+.segment-journey-tab[aria-selected="true"] { background: #fff; color: #6f0eaa; box-shadow: 0 4px 16px #17072426; }
+.segment-journey-panel { min-width: 0; margin-top: 24px; padding: 40px; border: 1px solid #e5d5ef; border-radius: 32px; background: #fff; box-shadow: 0 16px 48px #1707241a; }
+.segment-journey-panel[hidden], .segment-journey-tabs[hidden] { display: none; }
+.segment-journey-overview { margin-bottom: 32px; }
+.segment-journey-copy { min-width: 0; text-align: center; }
+.segment-detail-page .segment-journeys-band .segment-journey-panel h3 { max-width: none; margin: 0 -24px 16px; color: #300149; font-size: 28px; font-weight: 600; line-height: 1.25; letter-spacing: -.7px; }
+.segment-journey-copy > p { max-width: 580px; margin: 0 auto; color: #66596e; font-size: 16px; line-height: 1.8; }
+.segment-journey-action { display: flex; justify-content: center; margin-top: 32px; }
+.segment-journey-action .button { max-width: 100%; min-width: 0; min-height: 58px; padding: 16px 24px; font-size: 16px; white-space: normal; text-align: center; }
+.segment-journey-steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+.segment-journey-steps li { min-width: 0; padding: 24px; border: 1px solid #e9dcf1; border-radius: 24px; background: #faf7fd; }
+.segment-journey-number { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 20px; border-radius: 50%; background: #8312bf; color: #fff; font-size: 16px; font-weight: 600; }
+.segment-detail-page .segment-journey-steps h4 { margin: 0 0 12px; color: #300149; font-size: 19px; font-weight: 600; line-height: 1.35; letter-spacing: -.3px; }
+.segment-journey-steps p { margin: 0; color: #66596e; font-size: 16px; line-height: 1.8; }
+.segment-journey-tab:focus-visible { outline: 3px solid #d9b0f1; outline-offset: 3px; }
+.segment-journey-panel:focus-visible { outline: 3px solid #d9b0f1; outline-offset: 4px; }
 .segment-text-link { display: inline-flex; align-items: center; gap: 10px; margin-top: auto; color: #8312bf; font-size: 15px; font-weight: 500; line-height: 1.6; text-decoration: none; }
 .segment-text-link svg { width: 18px; height: 18px; flex: none; transition: transform .18s ease; }
 .segment-text-link:hover svg { transform: translateX(3px); }
 .segment-text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
-.segment-journeys-band .segment-text-link { color: #e3b2fa; }
 .segment-detail-page #duvidas .segment-text-link { margin-bottom: 24px; }
 .segment-detail-page .service-detail-hub-capture figcaption { font-size: 14px; }
 @media (max-width: 1000px) {
+  .segment-challenges-layout { gap: 24px; }
+  .segment-detail-page .segment-challenge-item h3 { font-size: 19px; }
+  .segment-video { grid-template-columns: minmax(0,1fr); gap: 32px; }
   .segment-hero-photo > img { height: auto; aspect-ratio: 3 / 2; }
-  .segment-paths { gap: 24px; }
-  .segment-paths article { padding-right: 22px; }
+  .segment-journey-tab { padding-inline: 12px; font-size: 14px; }
+  .segment-journey-steps { gap: 14px; }
+  .segment-journey-steps li { padding: 20px; }
 }
 @media (max-width: 760px) {
+  .segment-challenges-layout { grid-template-columns: minmax(0,1fr); gap: 28px; }
+  .segment-challenges-visual { border-radius: 24px; }
+  .segment-challenge-image { aspect-ratio: 4 / 3; }
+  .segment-challenge-image img { object-position: center 40%; }
+  .segment-challenge-image figcaption { padding: 48px 22px 22px; font-size: 20px; }
+  .segment-challenges .service-detail-section-action .button { width: 100%; }
+  .segment-video-copy .button { width: 100%; }
   .segment-detail-page .segment-hero { padding-top: 32px; }
   .segment-platforms { padding-block: 20px 40px; }
-  .segment-platforms ul { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px 24px; }
-  .segment-platforms img { max-width: 125px; height: 32px; }
-  .segment-paths { grid-template-columns: minmax(0,1fr); gap: 30px; }
-  .segment-paths article { padding: 0 0 30px; border-right: 0; border-bottom: 1px solid #d9b0f140; }
-  .segment-paths article:last-child { padding-bottom: 0; border-bottom: 0; }
-  .segment-path-icon { margin-bottom: 18px; }
-  .segment-paths p { margin-bottom: 18px; }
+  .segment-detail-page .segment-platforms h2 { font-size: 22px; }
+  .segment-platforms .logo-carousel { --logo-card-width: 144px; --logo-gap: 12px; }
+  .segment-journey-tabs { grid-template-columns: minmax(0,1fr); border-radius: 24px; }
+  .segment-journey-tab { min-height: 52px; font-size: 15px; }
+  .segment-journey-panel { padding: 24px; border-radius: 24px; }
+  .segment-detail-page .segment-journeys-band .segment-journey-panel h3 { margin-inline: 0; font-size: 25px; }
+  .segment-journey-action .button { width: 100%; }
+  .segment-journey-steps { grid-template-columns: minmax(0,1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   .segment-text-link svg { transition: none; }

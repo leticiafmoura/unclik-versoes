@@ -250,3 +250,18 @@ body.home-revision{font-family:var(--sans);color:var(--revision-ink)}
 /* Quebra de linha mais equilibrada em todos os textos da versão 2. */
 :root body.home-revision,:root body.home-revision *{text-wrap:pretty}
 :root body.home-revision .partners-copy,:root body.home-revision .partners-copy *{text-wrap:balance}
+
+/* Prova social da home, compartilhada pelas páginas internas atuais. */
+:root body.home-revision .unclik-client-proof{display:flex;align-items:center;gap:14px;margin-top:28px;text-align:left}
+:root body.home-revision .unclik-client-proof .hero-client-portraits{flex:none}
+:root body.home-revision .unclik-client-proof .hero-client-portraits img{width:54px;height:54px;flex-basis:54px;border-color:#faf7fd}
+:root body.home-revision .unclik-client-proof p{min-width:0;max-width:none;margin:0;color:#62566b;font-size:16px;line-height:1.7}
+:root body.home-revision .unclik-client-proof strong{color:#300149;font-size:inherit;font-weight:600}
+:root body.home-revision .unclik-client-proof.is-centered{justify-content:center}
+:root body.home-revision .unclik-client-proof.is-light p{color:#e8d7f0}
+:root body.home-revision .unclik-client-proof.is-light strong{color:#fff}
+:root body.home-revision .unclik-client-proof.is-light .hero-client-portraits img{border-color:#300149}
+@media(max-width:760px){
+ :root body.home-revision .unclik-client-proof{flex-direction:column;align-items:flex-start;gap:14px;margin-top:24px}
+ :root body.home-revision .unclik-client-proof.is-centered{align-items:center;text-align:center}
+}
